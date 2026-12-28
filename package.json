@@ -1,0 +1,8 @@
+{
+  "name": "mern-store",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ship": "node scripts/ship.mjs"
+  }
+}
