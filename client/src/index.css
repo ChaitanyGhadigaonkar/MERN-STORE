@@ -2,6 +2,25 @@
 
 @import "tailwindcss";
 
+/*
+  Tailwind v3 compatibility defaults:
+  - Restore gray-200 default border color (v4 changed it to currentColor)
+  - Restore pointer cursor on enabled buttons (v4 changed it to default)
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
 #root {
     max-width: 1280px;
     min-height: 100vh;
